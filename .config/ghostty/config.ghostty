@@ -1,4 +1,5 @@
 theme = Selenized Light
+mouse-hide-while-typing = true
 
 # Fonts: Monaspace, mixed per style
 font-family = "Monaspace Neon"
