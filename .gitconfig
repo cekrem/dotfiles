@@ -12,6 +12,7 @@
 	ls = ! git for-each-ref --sort=committerdate refs/heads/ --format='%(HEAD) %(color:yellow)%(refname:short)%(color:reset) - %(color:red)%(objectname:short)%(color:reset) - %(contents:subject) - %(authorname) (%(color:green)%(committerdate:relative)%(color:reset))'
   skip = update-index --skip-worktree
   unskip = update-index --no-skip-worktree
+  why-ignore = check-ignore --no-index -n -v
 [push]
 	default = current
 	autoSetupRemote = true

@@ -3,7 +3,6 @@
 .ctrlf
 .air.conf
 *.enc
-*foo*
 uat.env
 prod.env
 local.env
