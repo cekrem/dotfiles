@@ -19,9 +19,7 @@ export PATH=$PATH:~/.local/bin
 export PATH=$PATH:/Applications/Racket\ v8.8/bin
 export PATH="/usr/local/sbin:$PATH"
 export PATH="/opt/homebrew/opt/openjdk@21/bin:$PATH"
-export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
-
-# Haskell
+export PATH="/opt/homebrew/opt/libpq/bin:$PATH" # Haskell
 export PATH="$HOME/.ghcup/bin:$PATH"
 
 # gnu coreutils
