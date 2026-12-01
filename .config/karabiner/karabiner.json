@@ -1,4 +1,5 @@
 {
+    "global": { "ui_language": "en" },
     "profiles": [
         {
             "devices": [
@@ -20,6 +21,15 @@
                         {
                             "from": { "key_code": "right_option" },
                             "to": [{ "key_code": "return_or_enter" }]
+                        }
+                    ]
+                },
+                {
+                    "identifiers": { "is_keyboard": true },
+                    "simple_modifications": [
+                        {
+                            "from": { "key_code": "caps_lock" },
+                            "to": [{ "key_code": "escape" }]
                         }
                     ]
                 }

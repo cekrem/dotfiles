@@ -3,42 +3,48 @@ tap "heroku/brew"
 tap "holgerbrandl/tap"
 tap "omlahore/tap"
 tap "remotemobprogramming/brew"
+tap "timsutton/formulae"
 tap "tinygo-org/tools"
 # CLI tool for working with Architecture Decision Records
 brew "adr-tools"
-brew "glib"
-# OpenType text shaping engine
-brew "harfbuzz"
-# Tool for reverse engineering 3rd party, closed, binary Android apps
-brew "openssl@3"
-# Microsoft Azure CLI 2.0
-brew "azure-cli"
-# Bourne-Again SHell, a UNIX command interpreter
+# Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # High performance key/value database
 brew "berkeley-db", link: true
+# Zstandard is a real-time compression algorithm
+brew "zstd"
 # Fancy interface to the Python interpreter
 brew "bpython"
 # Incredibly fast JavaScript runtime, bundler, test runner, and package manager
 brew "bun"
 # Powerful, enterprise-ready, open source web server with automatic HTTPS
 brew "caddy"
+# Library for manipulating PNG images
+brew "libpng"
+# Core application library for C
+brew "glib"
 # Like cat but displays content with syntax highlighting
 brew "ccat"
 # Cross-platform make
 brew "cmake"
-# Powerful, clean, object-oriented scripting language
+# GNU File, Shell, and Text utilities
 brew "coreutils"
 # Reimplementation of ctags(1)
 brew "ctags"
+# TIFF library and utilities
+brew "libtiff"
+# Color management engine supporting ICC profiles
+brew "little-cms2"
 # Secure runtime for JavaScript and TypeScript
 brew "deno"
-# Static code analysis for Kotlin
+# .NET Core
+brew "dotnet"
+# Functional programming language for building browser-based GUIs
 brew "elm"
 # Elm source code formatter, inspired by gofmt
 brew "elm-format"
-# Validating, recursive, caching DNS resolver
-brew "unbound"
+# International domain name library (IDNA2008, Punycode and TR46)
+brew "libidn2"
 # GNU Transport Layer Security (TLS) Library
 brew "gnutls"
 # GNU Emacs text editor
@@ -47,8 +53,6 @@ brew "emacs"
 brew "entr"
 # Command-line tool to interact with exercism.io
 brew "exercism"
-# Perl script to extracts URLs from emails or plain text
-# Play, record, convert, and stream select audio and video codecs
 # User-friendly command-line shell for UNIX-like operating systems
 brew "fish"
 # Plugin manager for the Fish shell
@@ -69,13 +73,14 @@ brew "gh"
 brew "ghcup"
 # Distributed revision control system
 brew "git"
-# OpenGL and OpenGL ES reference compiler for shading languages
 # GNU implementation of the famous stream editor
 brew "gnu-sed"
 # Open source programming language to build simple/reliable/efficient software
 brew "go"
-# Open-source build automation tool based on the Groovy and Kotlin DSL
+# GNU grep, egrep and fgrep
 brew "grep"
+# OpenType text shaping engine
+brew "harfbuzz"
 # Haskell source code suggestions
 brew "hlint"
 # Improved top (interactive process viewer)
@@ -112,9 +117,9 @@ brew "neovim"
 brew "ninja"
 # Port scanning utility for large networks
 brew "nmap"
-# Open-source, cross-platform JavaScript runtime environment
-brew "node@20"
-# Development kit for the Java programming language
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
+# Swiss-army knife of markup format conversion
 brew "pandoc"
 # Highly capable, feature-rich programming language
 brew "perl"
@@ -156,6 +161,8 @@ brew "tidy-html5"
 brew "tree"
 # Parser generator tool
 brew "tree-sitter-cli"
+# Validating, recursive, caching DNS resolver
+brew "unbound"
 # Vi 'workalike' with many additional features
 brew "vim"
 # Executes a program periodically, showing output fullscreen
@@ -194,27 +201,19 @@ cask "karabiner-elements"
 cask "keycastr"
 # Markdown editor
 cask "markedit"
-# Provides updates to various Microsoft products
-cask "microsoft-auto-update"
-# Email client
-cask "microsoft-outlook"
 # Reverse proxy, secure introspectable tunnels to localhost
 cask "ngrok"
 # Replacement for Docker Desktop
 cask "orbstack"
 # Colour picker for colours onscreen
 cask "pika"
-cask "powershell"
 # Window snapping tool
 cask "rectangle-pro"
-# Team communication and collaboration software
-cask "slack"
 # Music streaming service
 cask "spotify"
 # Developer experience toolkit used to check, test, merge, and monitor code
 cask "trunk-io"
 go "github.com/air-verse/air"
-go "github.com/saibing/bingo"
 go "github.com/mdempsky/gocode"
 go "golang.org/x/tools/gopls"
 go "honnef.co/go/tools/cmd/staticcheck"
