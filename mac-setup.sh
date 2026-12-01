@@ -27,7 +27,7 @@ brew bundle install
 #vim -c PlugInstall -c UpdateRemotePlugins
 
 # Install oh-my-zsh
-sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+# sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 
 # Install rust
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
@@ -48,5 +48,5 @@ go install golang.org/x/tools/cmd/gopls@latest
 go install github.com/cjbassi/gotop@latest
 
 # Intsall lisp stuff with roswell
-ros install sbcl
-ros install cxxxr/sblint
+# ros install sbcl
+# ros install cxxxr/sblint

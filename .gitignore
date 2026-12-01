@@ -9,6 +9,8 @@
 !dec24vipps.code-profile
 !disippelskole.md
 
+!.homebrew/Brewfile
+
 # Cursor stuff
 !Library/Application Support/Cursor/User/
 !noredink-styleguide.md

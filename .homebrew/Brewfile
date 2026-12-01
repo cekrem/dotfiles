@@ -1,14 +1,14 @@
-tap "ankitpokhrel/jira-cli"
-tap "docker/tap"
+tap "docker/tap", trusted: { casks: ["sbx"] }
 tap "dsimunic/elm-wrap", trusted: true
 tap "heroku/brew"
 tap "holgerbrandl/tap"
 tap "homebrew/bundle"
 tap "jetbrains/utils", "https://github.com/JetBrains/homebrew-utils"
-tap "kardolus/chatgpt-cli"
 tap "microsoft/mssql-release"
+tap "omlahore/tap"
 tap "remotemobprogramming/brew"
 tap "sdkman/tap"
+tap "timsutton/formulae"
 tap "tinygo-org/tools"
 # CLI tool for working with Architecture Decision Records
 brew "adr-tools"
@@ -27,7 +27,7 @@ brew "harfbuzz"
 # Tool for reverse engineering 3rd party, closed, binary Android apps
 brew "apktool"
 # Cryptography and SSL/TLS Toolkit
-brew "openssl@3", link: true
+brew "openssl@3"
 # Microsoft Azure CLI 2.0
 brew "azure-cli"
 # Bourne-Again SHell, a UNIX command interpreter
@@ -108,6 +108,8 @@ brew "ghcup"
 brew "git"
 # OpenGL Extension Wrangler Library
 brew "glew"
+# OpenGL and OpenGL ES reference compiler for shading languages
+brew "glslang"
 # GNU implementation of the famous stream editor
 brew "gnu-sed"
 # Open source programming language to build simple/reliable/efficient software
@@ -124,6 +126,8 @@ brew "graphviz"
 brew "grep"
 # Post-modern modal text editor
 brew "helix"
+# Haskell source code suggestions
+brew "hlint"
 # Improved top (interactive process viewer)
 brew "htop"
 # User-friendly cURL replacement (command-line HTTP client)
@@ -206,6 +210,8 @@ brew "python@3.9"
 brew "reattach-to-user-namespace"
 # Perl-powered file rename script with many helpful built-ins
 brew "rename"
+# CLI tool for interacting with REST-ish HTTP APIs
+brew "restish"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
 # Readline wrapper: adds readline support to tools that lack it
@@ -240,6 +246,8 @@ brew "wget"
 brew "whisper.cpp"
 # Simulator for HTTP-based APIs
 brew "wiremock-standalone"
+# Generate your Xcode project from a spec file and your folder structure
+brew "xcodegen"
 # Command-line XML and HTML beautifier and content extractor
 brew "xq"
 # Linter for YAML files
@@ -258,19 +266,23 @@ brew "zsh-completions"
 brew "zsh-syntax-highlighting"
 # Elm package management wrapper with custom registry support
 brew "dsimunic/elm-wrap/elm-wrap"
+# Debloat macOS: turn off Apple Intelligence, analytics, ads and pop-ups
+brew "omlahore/tap/removemacai", trusted: true
+# Download iOS/tvOS/watchOS simulators without Xcode
+brew "timsutton/formulae/speedwagon", trusted: true
 # Automatic tiling window manager similar to xmonad
 cask "amethyst"
 # Command-line tools for building and debugging Android apps
 cask "android-commandlinetools"
 # Prevents your sleeping computer from connecting to Bluetooth accessories
 cask "bluesnooze"
-# Terminal-based AI coding assistant
-cask "claude-code"
 # Write, edit, and chat about your code with AI
 cask "cursor"
 # Clipboard manager for developers
 cask "flycut"
+# IBM Plex Mono patched with Nerd Fonts developer icons
 cask "font-blex-mono-nerd-font"
+# Five monospaced coding families with matching character widths
 cask "font-monaspace"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -299,8 +311,6 @@ cask "pika"
 cask "powershell"
 # Window snapping tool
 cask "rectangle-pro"
-# Build, run, and govern agents across the software development lifecycle
-cask "docker/tap/sbx", trusted: true
 # Team communication and collaboration software
 cask "slack"
 # Music streaming service
@@ -316,6 +326,5 @@ go "github.com/saibing/bingo"
 go "github.com/mdempsky/gocode"
 go "golang.org/x/tools/gopls"
 go "honnef.co/go/tools/cmd/staticcheck"
-npm "@anthropic-ai/claude-code"
 npm "gren-lang"
 npm "tailwindcss-language-server"
