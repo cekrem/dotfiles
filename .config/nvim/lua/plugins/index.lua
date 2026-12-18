@@ -48,6 +48,22 @@ return {
       return opts
     end,
   },
+  {
+    "mfussenegger/nvim-lint",
+    opts = {
+      linters_by_ft = {
+        go = { "staticcheck" },
+      },
+    },
+  },
+  {
+    "mason-org/mason.nvim",
+    opts = {
+      ensure_installed = {
+        "staticcheck",
+      },
+    },
+  },
   { "calind/selenized.nvim" },
   {
     "LazyVim/LazyVim",

@@ -1,0 +1,6 @@
+{"apis":{
+    "arcgis-api": {
+            "base_url": "http://localhost:8080",
+            "spec_url": "http://localhost:8080/openapi.json"
+        }
+  }}

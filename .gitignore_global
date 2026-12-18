@@ -38,3 +38,7 @@ work-summary.md
 ignore/
 .claude/skills
 **/.claude/skills
+tmp/
+tmp/**/
+**/tmp/**/*
+**/.air.toml
